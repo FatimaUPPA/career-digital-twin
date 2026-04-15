@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+chroma_db/
+.DS_Store
+*.egg-info/
+venv/
+docs/*.Zone.Identifier

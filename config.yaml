@@ -1,0 +1,23 @@
+llm:
+  provider: groq                          # groq | openai | ollama
+  model: llama-3.3-70b-versatile         # any OpenAI-compatible model
+  temperature: 0.2
+  max_tokens: 1024
+
+embedding:
+  provider: ollama                        # ollama | openai
+  model: nomic-embed-text                # any embedding model
+
+vectorstore:
+  path: ./chroma_db
+  collection: career_twin
+
+retrieval:
+  top_k: 5
+  score_threshold: 1.5
+
+chunking:
+  chunk_size: 512
+  chunk_overlap: 64
+
+docs_path: ./docs
